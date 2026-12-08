@@ -1,0 +1,80 @@
+*{
+    padding: 12px;
+    
+}
+.header{
+    display: flex;
+    background-color: #102A43;
+    justify-content:space-between;
+}
+.links{
+    display: flex;
+    padding: 10px 12px;
+    justify-content: space-between;
+}
+#logo{
+    color: white;
+}
+.ul{
+    list-style: none;
+    display: flex;
+    padding: 10px 12px;
+    gap: 12px;
+  
+}
+.primeira-caixa{
+    display: flex;
+    padding: 10px 12px;
+   
+}
+#Inicio{
+    text-decoration: none;
+    color: white;
+}
+#Programação{
+    text-decoration: none;
+    color: white;
+}
+#Palestrantes{
+     text-decoration: none;
+     color: white;
+}
+#Localização{
+     text-decoration: none;
+     color: white;
+}
+#Inscrição{
+     text-decoration: none;
+     color: white;
+}
+.prt-meio{
+    background-color: #163A5F; 
+
+}
+
+.d-h-l{
+    display: flex;
+    padding: 10px 12px;
+    gap: 20px;
+}
+.botao{
+    color: 102A43;
+    background-color: #F5A623;
+
+}
+.paragrafo{
+    color:#F5A623;
+}
+.h1{
+    color: white;
+}
+.amarelinho{
+    color: #F5A623;
+}
+.branquinho{
+    color: white;
+}
+.paragrafo2{
+    color: white;
+}
+
